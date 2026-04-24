@@ -1,4 +1,4 @@
-from src.main import generate_clickbait_report
+from main import generate_clickbait_report
 
 # Проверяем пограничные значения
 def test_generate_clickbait_report_border():

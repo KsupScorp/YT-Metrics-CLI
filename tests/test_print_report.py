@@ -1,4 +1,4 @@
-from src.main import print_report
+from main import print_report
 
 # Проверяем вывод в консоль
 def test_print_report_output(capsys):

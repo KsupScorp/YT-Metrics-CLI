@@ -1,5 +1,5 @@
 import sys
-from src.main import main
+from main import main
 
 # Интеграционное тестирование 
 def test_main_clickbait(tmp_path, monkeypatch, capsys):

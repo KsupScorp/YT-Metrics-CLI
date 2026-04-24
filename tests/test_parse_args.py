@@ -1,5 +1,5 @@
 import sys
-from src.main import parse_args
+from main import parse_args
 
 #Имитация пользовательского ввода аргументов
 def test_parse_args_valid(monkeypatch):

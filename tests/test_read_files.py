@@ -1,4 +1,4 @@
-from src.main import read_files
+from main import read_files
 
 # Проверка нормальной работы: несколько файлов, все значения сохранены, численные значения преобразованы в float
 def test_read_files_success(tmp_path):
